@@ -91,4 +91,4 @@ Expected output: `43 separated blocks; 39 free digits`.
 
 The check does **not** enumerate the $5^{39}$ free assignments. A completion of cost at most 65 would settle this row alone. A proof that every completion costs at least 66 would disprove the conjecture. Neither conclusion follows from the reduction. The argument above is a mathematical proof with finite Python checks, not a Lean verification.
 
-Evyavan Choudhary directed this investigation with AI assistance in the mathematical analysis and computational checks.
+ChatGPT was used in the development of this research.
